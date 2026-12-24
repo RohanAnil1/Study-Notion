@@ -37,11 +37,13 @@ npm run check:transcripts                                           # reads a sh
 
 ## Launch on Vercel
 
-1. In Vercel, import the repository and set **Root Directory** to `web`.
-2. Add a Neon Postgres database from Vercel's Storage tab. It sets `DATABASE_URL` and `DATABASE_URL_UNPOOLED`. Keep it in the same region as the functions.
-3. In Google Cloud, create an OAuth client for a web application. Its redirect address is `https://YOUR-ADDRESS/api/auth/callback/google`.
-4. Add the other names from `.env.example` as environment variables. Use a different long random text for each of the three secrets.
-5. Deploy. The build creates or updates the tables first, then builds the app.
+Vercel builds a new project from `main`, so the app has to be on `main` first.
+
+1. In Vercel, import the repository, set **Root Directory** to `web`, and add the names from `.env.example` as environment variables. Leave out `DATABASE_URL`, and `BETTER_AUTH_URL` unless you have your own domain. Use a different long random text for each of the three secrets.
+2. Deploy. This first build stops at the database step, because there is no database yet.
+3. Install Neon from the Vercel Marketplace and connect it to the project, for the Production environment only. Otherwise preview builds would change the live tables. It sets `DATABASE_URL` and `DATABASE_URL_UNPOOLED`. Pick the region closest to the functions.
+4. In Google Cloud, create an OAuth client for a web application. Its redirect address is `https://YOUR-ADDRESS/api/auth/callback/google`. Add its ID and secret in Vercel.
+5. Redeploy. The build creates or updates the tables first, then builds the app.
 
 Google sign-in works at the live address only, not on preview deployments. The daily job in `vercel.json` reads lectures that were left waiting.
 

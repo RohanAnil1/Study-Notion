@@ -1,0 +1,7 @@
+.adult { display: grid; gap: 1rem; justify-items: start; }
+.adult label { display: flex; gap: 0.75rem; align-items: center; min-height: 44px; font-weight: 600; }
+.adult input { width: 22px; height: 22px; }
+.tests { width: 100%; margin-top: 1rem; padding-top: 1.5rem; border-top: 1px solid var(--line); }
+.tests form { display: block; }
+.tests button { display: grid; width: 100%; padding: 0.75rem 0.25rem; border: 0; border-bottom: 1px solid var(--line); background: none; text-align: left; }
+.tests button:hover { background: var(--todo); }

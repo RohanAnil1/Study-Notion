@@ -1,0 +1,4 @@
+.first { max-width: 1100px; padding: 2.5rem 2rem 4rem; }
+.first > p { max-width: 65ch; margin-top: 0.5rem; }
+.first > h2 { margin-top: 2.5rem; font-size: 1.25rem; }
+@media (max-width: 719px) { .first { padding: 1.5rem 1rem 3rem; } }

@@ -1,0 +1,57 @@
+.page { overflow-x: clip; }
+.hero { padding: 0 2rem 2.75rem; background: var(--yellow); color: var(--on-yellow); }
+.hero :focus-visible { outline-color: var(--on-yellow); }
+.hero nav { display: flex; justify-content: space-between; align-items: center; min-height: 64px; font-weight: 600; }
+.hero nav a { display: grid; align-items: center; min-height: 44px; padding: 0 0.5rem; }
+.logo { font-size: 1.5rem; font-weight: 800; font-stretch: 80%; }
+.pitch { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 2rem 4rem; align-items: end; margin-top: 2rem; }
+.pitch h1 { max-width: 9em; font-size: clamp(3rem, 7.2vw, 6rem); line-height: 0.92; font-weight: 800; font-stretch: 72%; letter-spacing: -0.025em; }
+.pitch p { max-width: 34em; font-size: 1.1875rem; line-height: 1.45; }
+.start { display: inline-flex; align-items: center; min-height: 56px; margin-top: 1.25rem; padding: 0 1.75rem; border: 0; border-radius: var(--radius); background: var(--on-yellow); color: #fff; font-size: 1.125rem; font-weight: 700; text-decoration: none; }
+.start:hover { text-decoration: underline; }
+
+.demo { padding-top: 1.75rem; }
+.try { display: grid; grid-template-columns: 400px minmax(0, 1fr); gap: 1rem 2rem; align-items: end; padding: 0 2rem 1.75rem; }
+.try p { min-height: 2.9em; align-content: center; font-size: 1.0625rem; }
+.page .demo section { padding-bottom: 0.75rem; }
+.credit { padding: 0 2rem; color: var(--muted); }
+.narrow { display: none; }
+
+.sitting { margin-top: 5rem; padding: 0 2rem; }
+.sitting h2, .end h2 { font-size: clamp(2rem, 4vw, 3.25rem); line-height: 1; font-weight: 800; font-stretch: 76%; letter-spacing: -0.015em; text-wrap: balance; }
+.sitting ol { margin-top: 1.75rem; border-top: 1.5px solid var(--ink); }
+.sitting li { display: grid; grid-template-columns: 7rem minmax(0, 1fr) minmax(0, 1.35fr); gap: 0.5rem 2rem; align-items: baseline; padding: 1.375rem 0; border-bottom: 1px solid var(--line); }
+.sitting li > span { font-size: 1.625rem; font-weight: 800; font-stretch: 78%; }
+.sitting h3 { font-size: 1.625rem; line-height: 1.1; font-weight: 700; font-stretch: 84%; }
+.sitting p { max-width: 60ch; font-size: 1.0625rem; }
+
+.end { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); gap: 1.5rem 4rem; margin-top: 5rem; padding: 3.5rem 2rem; background: var(--yellow); color: var(--on-yellow); }
+.end :focus-visible { outline-color: var(--on-yellow); }
+.end p { max-width: 58ch; font-size: 1.0625rem; }
+.end p + p { margin-top: 0.75rem; }
+.footer { padding: 1rem 2rem; }
+.footer a { display: inline-grid; align-items: center; min-height: 44px; }
+
+@media (max-width: 1023px) {
+  .pitch { grid-template-columns: minmax(0, 1fr); align-items: start; }
+  .try { grid-template-columns: minmax(0, 400px); }
+  .sitting li { grid-template-columns: 5rem minmax(0, 1fr); }
+  .sitting li p { grid-column: 2; }
+  .end { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 719px) {
+  .hero, .sitting, .credit { padding-inline: 1rem; }
+  .hero { padding-bottom: 2rem; }
+  .pitch { margin-top: 1rem; }
+  .try { grid-template-columns: minmax(0, 1fr); padding: 0 1rem 0.5rem; }
+  /* The whole course would be a very long list here, so stop after the hours around the next lecture */
+  .demo [data-hour]:not([data-hour='1'], [data-hour='2'], [data-hour='3'], [data-hour='4'], [data-hour='5'], [data-hour='6']) { display: none; }
+  .wide { display: none; }
+  .narrow { display: inline; }
+  .sitting, .end { margin-top: 3.5rem; }
+  .sitting li { grid-template-columns: minmax(0, 1fr); gap: 0.25rem; }
+  .sitting li p { grid-column: 1; }
+  .end { padding: 2.5rem 1rem; }
+  .footer { padding: 1rem; }
+  .page main { padding-bottom: 0; }
+}

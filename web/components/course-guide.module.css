@@ -1,0 +1,144 @@
+.top {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 400px 300px;
+  gap: 2rem;
+  padding: 1.5rem 2rem 1.75rem;
+}
+
+.next { display: flex; gap: 1.5rem; align-items: flex-start; }
+.next h1 { margin: 0.125rem 0 0.375rem; }
+.number {
+  padding-top: 0.5rem;
+  color: var(--course-text);
+  font-size: 8.25rem;
+  line-height: 0.8;
+  font-weight: 800;
+  font-stretch: 75%;
+  letter-spacing: -0.03em;
+}
+.actions { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1rem; }
+
+/* Time choice: a real radio group, drawn as one control */
+.times { display: grid; grid-template-columns: repeat(4, 1fr); min-width: 0; padding: 0; border: 0; }
+.times legend { margin-bottom: 0.625rem; padding: 0; font-size: 1rem; font-weight: 700; }
+.times label { position: relative; cursor: pointer; }
+.times input { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; cursor: pointer; }
+.times span {
+  display: grid;
+  place-items: center;
+  min-height: 44px;
+  border: 1.5px solid var(--ink);
+  border-left-width: 0;
+  font-weight: 600;
+}
+.times label:first-of-type span { border-left-width: 1.5px; border-radius: var(--radius) 0 0 var(--radius); }
+.times label:last-of-type span { border-radius: 0 var(--radius) var(--radius) 0; }
+.times label:hover span { background: var(--todo); }
+.times input:checked + span { background: var(--yellow); color: var(--on-yellow); font-weight: 800; }
+.times input:focus-visible + span { outline: 3px solid var(--ink); outline-offset: 2px; position: relative; z-index: 1; }
+.fit { margin-top: 0.75rem; min-height: 2.9em; }
+
+.guide { padding: 0 2rem 3rem; }
+.heading { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 0.25rem 1.5rem; margin-bottom: 0.375rem; }
+.heading h2 { font-size: 1.25rem; }
+.key { display: flex; flex-wrap: wrap; gap: 0.25rem 1.125rem; font-size: 0.8125rem; }
+.key i { display: inline-block; width: 18px; height: 12px; margin-right: 6px; vertical-align: -1px; }
+
+.axis { position: relative; height: 1.25rem; margin-left: 64px; color: var(--muted); font-size: 0.75rem; }
+.axis i { position: absolute; font-style: normal; transform: translateX(-50%); }
+
+.row { display: flex; height: 36px; }
+.row h3 { flex: 0 0 64px; color: var(--muted); font-size: 0.75rem; font-weight: 400; line-height: 34px; }
+.lane { position: relative; flex: 1; }
+.past > button { display: none; }
+
+.block {
+  position: absolute;
+  top: 0;
+  left: var(--left);
+  width: var(--width);
+  height: 34px;
+  padding-right: 2px;
+  container-type: inline-size;
+}
+.block > * {
+  position: relative; /* keeps hidden words inside the block */
+  display: block;
+  height: 100%;
+  padding: 0 7px;
+  overflow: hidden;
+  font-size: 0.8125rem;
+  font-stretch: 80%;
+  line-height: 34px;
+  text-decoration: none;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.block > :focus-visible { outline-offset: -3px; }
+.block > :is(.watched, .strong):focus-visible { outline-color: var(--on-course); }
+.block > .upNext:focus-visible { outline-color: var(--on-yellow); outline-offset: -7px; } /* inside its own outline */
+.length { display: none; }
+
+/* A state is never told by colour alone: fill, outline and weight differ too */
+.watched { background: var(--course); color: var(--on-course); }
+.block a.watched:hover { text-decoration: underline; }
+.todo { background: var(--todo); }
+.block a.todo:hover { background: var(--todo-hover); }
+.fits { background: var(--fits); box-shadow: inset 0 0 0 1.5px var(--fits-edge); }
+/* Choosing a time lights the lectures one after another */
+.chosen .fits { animation: light 180ms var(--ease) calc(var(--order) * 35ms) backwards; }
+@keyframes light { from { background: var(--todo); box-shadow: none; } }
+.block a.fits:hover { text-decoration: underline; }
+.upNext { background: var(--yellow); color: var(--on-yellow); box-shadow: inset 0 0 0 3px var(--ink); font-weight: 800; }
+.block a.upNext:hover { text-decoration: underline; }
+
+/* How well a lecture is known: solid, outlined, or striped, so it reads without colour */
+.strong { background: var(--course); color: var(--on-course); }
+.fair { background: var(--raised); box-shadow: inset 0 0 0 1.5px var(--course-text), inset 0 -6px 0 var(--course-text); }
+.weak { background: repeating-linear-gradient(135deg, var(--fits) 0 6px, var(--raised) 6px 12px); box-shadow: inset 0 0 0 1.5px var(--fits-edge); font-weight: 700; }
+.none { background: var(--todo); }
+.block a:is(.strong, .fair, .weak, .none):hover { text-decoration: underline; }
+
+/* Too narrow for words: hidden from sight only, so the link keeps its name */
+@container (max-width: 58px) { .name { position: absolute; clip-path: inset(50%); } }
+@container (max-width: 26px) { .block > * { padding: 0; } .block b { position: absolute; clip-path: inset(50%); } }
+
+@media (max-width: 1159px) {
+  .top { grid-template-columns: 1fr 1fr; }
+  .next { grid-column: 1 / -1; }
+}
+
+/* Phone: the same guide as a list. Watched hours fold away and the last few watched shrink to numbers, so the next one stays close. */
+@media (max-width: 719px) {
+  .top { grid-template-columns: minmax(0, 1fr); gap: 1.5rem; padding: 1.25rem 1rem 1.5rem; }
+  .next { gap: 1rem; }
+  .number { font-size: 5rem; }
+  .guide { padding: 0 1rem 2rem; }
+  .axis, .part { display: none; }
+  .row { display: block; height: auto; margin-top: 1rem; }
+  .row:not(:has(.block:not(.part))) { display: none; }
+  .row h3 { font-weight: 600; line-height: 1.5rem; }
+  .lane { display: flex; flex-wrap: wrap; gap: 4px; }
+
+  .block { position: relative; inset: auto; flex: 1 0 100%; width: auto; height: auto; padding: 0; container-type: normal; }
+  .block > * { display: grid; grid-template-columns: 2rem 1fr auto; align-items: center; min-height: 48px; padding: 8px 10px 12px; font-size: 0.9375rem; font-stretch: 90%; line-height: 1.25; white-space: normal; }
+  .block .length { display: block; font-size: 0.8125rem; }
+  .block > *::after { content: ''; position: absolute; left: 0; bottom: 0; width: var(--length); height: 4px; background: currentColor; opacity: 0.45; }
+
+  .past > button { display: flex; justify-content: space-between; align-items: center; gap: 1rem; width: 100%; min-height: 48px; margin-top: 1rem; padding: 0 0.875rem; border: 0; background: var(--course); color: var(--on-course); font-weight: 700; text-align: left; }
+  .past[data-open='true'] > button svg { transform: rotate(180deg); }
+  .past[data-open='false'] .row { display: none; }
+
+  .block:not(.past *):has(.watched) { flex: 0 0 44px; }
+  .block:not(.past *) .watched { display: grid; grid-template-columns: 1fr; place-items: center; min-height: 44px; padding: 0; }
+  .block:not(.past *) .watched .name { position: absolute; clip-path: inset(50%); }
+  .block:not(.past *) .watched .length, .block:not(.past *) .watched::after { display: none; }
+}
+
+@media (forced-colors: active) {
+  .watched { border: 2px solid; }
+  .upNext { border: 4px double; }
+  .fits, .weak { border: 1px dashed; }
+  .strong { border: 2px solid; }
+  .fair { border: 1px solid; }
+}

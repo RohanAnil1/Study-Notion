@@ -1,0 +1,8 @@
+.course { display: grid; grid-template-columns: minmax(0, 22rem) minmax(0, 1fr); gap: 2rem; padding: 1.5rem 0; border-bottom: 1px solid var(--line); }
+.course h3 { font-size: 1.25rem; line-height: 1.25; font-stretch: 90%; }
+.actions { display: flex; flex-wrap: wrap; align-items: center; gap: 0.75rem 1rem; margin-top: 0.875rem; }
+.strip { display: grid; align-content: start; }
+.strip div { display: flex; }
+.strip i { border-right: 2px solid var(--ground); background: var(--course); }
+.strip .left { background: color-mix(in srgb, var(--course-text, var(--ink)) 34%, var(--ground)); }
+@media (max-width: 719px) { .course { grid-template-columns: minmax(0, 1fr); gap: 1rem; } }

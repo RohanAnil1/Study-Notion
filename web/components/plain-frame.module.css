@@ -1,0 +1,10 @@
+.bar { display: flex; align-items: center; min-height: 64px; padding: 0 2rem; background: var(--yellow); color: var(--on-yellow); }
+.bar a { display: grid; align-items: center; min-height: 44px; font-size: 1.5rem; font-weight: 800; font-stretch: 80%; text-decoration: none; }
+.bar a:hover { text-decoration: underline; }
+.bar :focus-visible { outline-color: var(--on-yellow); }
+.page { display: grid; justify-items: start; gap: 1rem; max-width: 42rem; padding: 2.5rem 2rem 4rem; }
+@media (max-width: 719px) {
+  .bar { min-height: 56px; padding: 0 1rem; }
+  .bar a { font-size: 1.25rem; }
+  .page { padding: 1.5rem 1rem 3rem; }
+}

@@ -1,0 +1,22 @@
+.page { display: grid; grid-template-columns: minmax(0, 1fr) 420px; grid-template-rows: auto 1fr; gap: 2.5rem 2rem; max-width: 1500px; padding: 1.5rem 2rem 3rem; }
+.video { aspect-ratio: 16 / 9; max-height: 72vh; width: 100%; background: #000; }
+.video iframe { display: block; width: 100%; height: 100%; border: 0; }
+.about { display: flex; gap: 1.5rem; margin-top: 1.5rem; }
+.about h1 { margin: 0.125rem 0 0.375rem; }
+.number { padding-top: 0.375rem; color: var(--course-text); font-size: 6rem; line-height: 0.8; font-weight: 800; font-stretch: 75%; letter-spacing: -0.03em; }
+.actions { display: flex; flex-wrap: wrap; align-items: center; gap: 0.75rem 1rem; margin-top: 1rem; }
+.page > :nth-child(2) { grid-column: 2; grid-row: 1 / span 2; } /* the study tools, beside everything */
+.queue { max-width: 760px; }
+.queue h2 { margin-bottom: 0.25rem; }
+.queue a { display: grid; grid-template-columns: 2rem 1fr auto; gap: 0.5rem; align-items: center; min-height: 44px; padding: 0.5rem 0.25rem; border-bottom: 1px solid var(--line); text-decoration: none; }
+.queue a:hover { background: var(--todo); }
+@media (max-width: 1099px) {
+  .page { grid-template-columns: minmax(0, 1fr); grid-template-rows: none; }
+  .page > :nth-child(2) { grid-column: 1; grid-row: auto; }
+}
+@media (max-width: 719px) {
+  .page { gap: 1.5rem; padding: 0 0 2rem; }
+  .about { gap: 1rem; margin-top: 1.25rem; padding: 0 1rem; }
+  .number { font-size: 4rem; }
+  .queue { padding: 0 1rem; }
+}

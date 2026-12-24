@@ -1,0 +1,14 @@
+# The repo root ignores every lib/ folder (a Python rule); this app's code lives in one.
+!/lib/
+
+node_modules/
+.next*/
+.data/
+next-env.d.ts
+*.tsbuildinfo
+test-results/
+playwright-report/
+.env*
+!tests/browser.env
+!.env.example
+.vercel

@@ -1,0 +1,1 @@
+ALTER TABLE "card_schedule" ADD COLUMN "first_review" timestamp with time zone NOT NULL;

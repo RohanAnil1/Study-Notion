@@ -1,0 +1,13 @@
+.page { display: grid; justify-items: start; gap: 1.25rem; max-width: 1060px; padding: 2.5rem 2rem 4rem; }
+.certificate { display: grid; gap: 0.75rem; width: 100%; padding: 3rem; border: 1.5px solid var(--ink); background: var(--raised); font-size: 1.125rem; print-color-adjust: exact; }
+.certificate h1 { font-size: clamp(2rem, 5vw, 3.75rem); line-height: 1; font-stretch: 78%; }
+.logo { justify-self: start; margin-bottom: 1.5rem; padding: 0.25rem 0.75rem; background: var(--yellow); color: var(--on-yellow); font-size: 1.5rem; font-weight: 800; font-stretch: 80%; }
+.shape { display: grid; gap: 2px; margin: 1.5rem 0 0.5rem; }
+.shape div { display: flex; height: 12px; }
+.shape i { border-right: 2px solid var(--raised); background: var(--course); }
+.small { max-width: 65ch; color: var(--muted); font-size: 0.875rem; }
+@media (max-width: 719px) { .page { padding: 1rem 1rem 3rem; } .certificate { padding: 1.5rem; } }
+@media print {
+  .page { padding: 0; max-width: none; }
+  .certificate { border-width: 1pt; }
+}

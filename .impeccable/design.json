@@ -1,0 +1,792 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-23T21:36:59+00:00",
+  "title": "Design System: Study-Notion",
+  "extensions": {
+    "colorMeta": {
+      "yellow": {
+        "role": "primary",
+        "displayName": "Listings Yellow",
+        "canonical": "#ffc51f",
+        "tonalRamp": [
+          "oklch(15% 0.068 86)",
+          "oklch(27% 0.118 86)",
+          "oklch(38% 0.152 86)",
+          "oklch(50% 0.169 86)",
+          "oklch(61% 0.169 86)",
+          "oklch(73% 0.135 86)",
+          "oklch(84% 0.085 86)",
+          "oklch(95% 0.034 86)"
+        ]
+      },
+      "on-yellow": {
+        "role": "neutral",
+        "displayName": "On yellow",
+        "canonical": "#14181f",
+        "tonalRamp": [
+          "oklch(15% 0.006 262)",
+          "oklch(27% 0.011 262)",
+          "oklch(38% 0.014 262)",
+          "oklch(50% 0.015 262)",
+          "oklch(61% 0.015 262)",
+          "oklch(73% 0.012 262)",
+          "oklch(84% 0.008 262)",
+          "oklch(95% 0.003 262)"
+        ]
+      },
+      "ground": {
+        "role": "neutral",
+        "displayName": "Cool Ground",
+        "canonical": "#f3f5f4",
+        "tonalRamp": [
+          "oklch(15% 0.001 165)",
+          "oklch(27% 0.002 165)",
+          "oklch(38% 0.002 165)",
+          "oklch(50% 0.002 165)",
+          "oklch(61% 0.002 165)",
+          "oklch(73% 0.002 165)",
+          "oklch(84% 0.001 165)",
+          "oklch(95% 0.000 165)"
+        ]
+      },
+      "raised": {
+        "role": "neutral",
+        "displayName": "Raised",
+        "canonical": "#ffffff",
+        "tonalRamp": [
+          "oklch(15% 0.000 131)",
+          "oklch(27% 0.000 131)",
+          "oklch(38% 0.000 131)",
+          "oklch(50% 0.000 131)",
+          "oklch(61% 0.000 131)",
+          "oklch(73% 0.000 131)",
+          "oklch(84% 0.000 131)",
+          "oklch(95% 0.000 131)"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "canonical": "#14181f",
+        "tonalRamp": [
+          "oklch(15% 0.006 262)",
+          "oklch(27% 0.011 262)",
+          "oklch(38% 0.014 262)",
+          "oklch(50% 0.015 262)",
+          "oklch(61% 0.015 262)",
+          "oklch(73% 0.012 262)",
+          "oklch(84% 0.008 262)",
+          "oklch(95% 0.003 262)"
+        ]
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Muted Slate",
+        "canonical": "#4b535f",
+        "tonalRamp": [
+          "oklch(15% 0.009 258)",
+          "oklch(27% 0.016 258)",
+          "oklch(38% 0.020 258)",
+          "oklch(50% 0.022 258)",
+          "oklch(61% 0.022 258)",
+          "oklch(73% 0.018 258)",
+          "oklch(84% 0.011 258)",
+          "oklch(95% 0.004 258)"
+        ]
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Hairline",
+        "canonical": "#c9cfcd",
+        "tonalRamp": [
+          "oklch(15% 0.003 174)",
+          "oklch(27% 0.005 174)",
+          "oklch(38% 0.006 174)",
+          "oklch(50% 0.007 174)",
+          "oklch(61% 0.007 174)",
+          "oklch(73% 0.006 174)",
+          "oklch(84% 0.004 174)",
+          "oklch(95% 0.001 174)"
+        ]
+      },
+      "todo": {
+        "role": "neutral",
+        "displayName": "To-go Grey",
+        "canonical": "#dde3e8",
+        "tonalRamp": [
+          "oklch(15% 0.004 243)",
+          "oklch(27% 0.007 243)",
+          "oklch(38% 0.008 243)",
+          "oklch(50% 0.009 243)",
+          "oklch(61% 0.009 243)",
+          "oklch(73% 0.008 243)",
+          "oklch(84% 0.005 243)",
+          "oklch(95% 0.002 243)"
+        ]
+      },
+      "todo-hover": {
+        "role": "neutral",
+        "displayName": "Todo hover",
+        "canonical": "#ccd5dc",
+        "tonalRamp": [
+          "oklch(15% 0.006 241)",
+          "oklch(27% 0.010 241)",
+          "oklch(38% 0.012 241)",
+          "oklch(50% 0.014 241)",
+          "oklch(61% 0.014 241)",
+          "oklch(73% 0.011 241)",
+          "oklch(84% 0.007 241)",
+          "oklch(95% 0.003 241)"
+        ]
+      },
+      "fits": {
+        "role": "primary",
+        "displayName": "Pale Listings Yellow",
+        "canonical": "#ffe48a",
+        "tonalRamp": [
+          "oklch(15% 0.046 93)",
+          "oklch(27% 0.080 93)",
+          "oklch(38% 0.102 93)",
+          "oklch(50% 0.114 93)",
+          "oklch(61% 0.114 93)",
+          "oklch(73% 0.091 93)",
+          "oklch(84% 0.057 93)",
+          "oklch(95% 0.023 93)"
+        ]
+      },
+      "fits-edge": {
+        "role": "neutral",
+        "displayName": "Fits edge",
+        "canonical": "#14181f",
+        "tonalRamp": [
+          "oklch(15% 0.006 262)",
+          "oklch(27% 0.011 262)",
+          "oklch(38% 0.014 262)",
+          "oklch(50% 0.015 262)",
+          "oklch(61% 0.015 262)",
+          "oklch(73% 0.012 262)",
+          "oklch(84% 0.008 262)",
+          "oklch(95% 0.003 262)"
+        ]
+      },
+      "danger": {
+        "role": "status",
+        "displayName": "Danger",
+        "canonical": "#a3201d",
+        "tonalRamp": [
+          "oklch(15% 0.067 28)",
+          "oklch(27% 0.117 28)",
+          "oklch(38% 0.151 28)",
+          "oklch(50% 0.167 28)",
+          "oklch(61% 0.167 28)",
+          "oklch(73% 0.134 28)",
+          "oklch(84% 0.084 28)",
+          "oklch(95% 0.033 28)"
+        ]
+      },
+      "good": {
+        "role": "status",
+        "displayName": "Good",
+        "canonical": "#0b6b46",
+        "tonalRamp": [
+          "oklch(15% 0.041 160)",
+          "oklch(27% 0.071 160)",
+          "oklch(38% 0.092 160)",
+          "oklch(50% 0.102 160)",
+          "oklch(61% 0.102 160)",
+          "oklch(73% 0.081 160)",
+          "oklch(84% 0.051 160)",
+          "oklch(95% 0.020 160)"
+        ]
+      },
+      "on-course": {
+        "role": "neutral",
+        "displayName": "On course",
+        "canonical": "#ffffff",
+        "tonalRamp": [
+          "oklch(15% 0.000 131)",
+          "oklch(27% 0.000 131)",
+          "oklch(38% 0.000 131)",
+          "oklch(50% 0.000 131)",
+          "oklch(61% 0.000 131)",
+          "oklch(73% 0.000 131)",
+          "oklch(84% 0.000 131)",
+          "oklch(95% 0.000 131)"
+        ]
+      },
+      "course-0-magenta": {
+        "role": "secondary",
+        "displayName": "Course 0 magenta",
+        "canonical": "#b3266e",
+        "tonalRamp": [
+          "oklch(15% 0.074 355)",
+          "oklch(27% 0.130 355)",
+          "oklch(38% 0.167 355)",
+          "oklch(50% 0.186 355)",
+          "oklch(61% 0.186 355)",
+          "oklch(73% 0.149 355)",
+          "oklch(84% 0.093 355)",
+          "oklch(95% 0.037 355)"
+        ]
+      },
+      "course-1-blue": {
+        "role": "secondary",
+        "displayName": "Course 1 blue",
+        "canonical": "#1f4fd8",
+        "tonalRamp": [
+          "oklch(15% 0.086 265)",
+          "oklch(27% 0.151 265)",
+          "oklch(38% 0.194 265)",
+          "oklch(50% 0.216 265)",
+          "oklch(61% 0.216 265)",
+          "oklch(73% 0.173 265)",
+          "oklch(84% 0.108 265)",
+          "oklch(95% 0.043 265)"
+        ]
+      },
+      "course-2-green": {
+        "role": "secondary",
+        "displayName": "Course 2 green",
+        "canonical": "#0b7a50",
+        "tonalRamp": [
+          "oklch(15% 0.045 160)",
+          "oklch(27% 0.079 160)",
+          "oklch(38% 0.101 160)",
+          "oklch(50% 0.113 160)",
+          "oklch(61% 0.113 160)",
+          "oklch(73% 0.090 160)",
+          "oklch(84% 0.056 160)",
+          "oklch(95% 0.023 160)"
+        ]
+      },
+      "course-3-rust": {
+        "role": "secondary",
+        "displayName": "Course 3 rust",
+        "canonical": "#b5410f",
+        "tonalRamp": [
+          "oklch(15% 0.064 40)",
+          "oklch(27% 0.112 40)",
+          "oklch(38% 0.144 40)",
+          "oklch(50% 0.160 40)",
+          "oklch(61% 0.160 40)",
+          "oklch(73% 0.128 40)",
+          "oklch(84% 0.080 40)",
+          "oklch(95% 0.032 40)"
+        ]
+      },
+      "course-4-teal": {
+        "role": "secondary",
+        "displayName": "Course 4 teal",
+        "canonical": "#0b6e80",
+        "tonalRamp": [
+          "oklch(15% 0.034 215)",
+          "oklch(27% 0.059 215)",
+          "oklch(38% 0.076 215)",
+          "oklch(50% 0.085 215)",
+          "oklch(61% 0.085 215)",
+          "oklch(73% 0.068 215)",
+          "oklch(84% 0.042 215)",
+          "oklch(95% 0.017 215)"
+        ]
+      },
+      "ground-dark": {
+        "role": "neutral",
+        "displayName": "Cool Ground (dark theme)",
+        "canonical": "#11151a",
+        "tonalRamp": [
+          "oklch(15% 0.005 254)",
+          "oklch(27% 0.008 254)",
+          "oklch(38% 0.011 254)",
+          "oklch(50% 0.012 254)",
+          "oklch(61% 0.012 254)",
+          "oklch(73% 0.010 254)",
+          "oklch(84% 0.006 254)",
+          "oklch(95% 0.002 254)"
+        ]
+      },
+      "raised-dark": {
+        "role": "neutral",
+        "displayName": "Raised (dark theme)",
+        "canonical": "#1a2027",
+        "tonalRamp": [
+          "oklch(15% 0.006 252)",
+          "oklch(27% 0.011 252)",
+          "oklch(38% 0.014 252)",
+          "oklch(50% 0.016 252)",
+          "oklch(61% 0.016 252)",
+          "oklch(73% 0.013 252)",
+          "oklch(84% 0.008 252)",
+          "oklch(95% 0.003 252)"
+        ]
+      },
+      "ink-dark": {
+        "role": "neutral",
+        "displayName": "Ink (dark theme)",
+        "canonical": "#eef1ef",
+        "tonalRamp": [
+          "oklch(15% 0.002 157)",
+          "oklch(27% 0.003 157)",
+          "oklch(38% 0.004 157)",
+          "oklch(50% 0.004 157)",
+          "oklch(61% 0.004 157)",
+          "oklch(73% 0.003 157)",
+          "oklch(84% 0.002 157)",
+          "oklch(95% 0.001 157)"
+        ]
+      },
+      "muted-dark": {
+        "role": "neutral",
+        "displayName": "Muted Slate (dark theme)",
+        "canonical": "#a9b2bc",
+        "tonalRamp": [
+          "oklch(15% 0.007 251)",
+          "oklch(27% 0.012 251)",
+          "oklch(38% 0.016 251)",
+          "oklch(50% 0.018 251)",
+          "oklch(61% 0.018 251)",
+          "oklch(73% 0.014 251)",
+          "oklch(84% 0.009 251)",
+          "oklch(95% 0.004 251)"
+        ]
+      },
+      "line-dark": {
+        "role": "neutral",
+        "displayName": "Hairline (dark theme)",
+        "canonical": "#353e48",
+        "tonalRamp": [
+          "oklch(15% 0.008 251)",
+          "oklch(27% 0.015 251)",
+          "oklch(38% 0.019 251)",
+          "oklch(50% 0.021 251)",
+          "oklch(61% 0.021 251)",
+          "oklch(73% 0.017 251)",
+          "oklch(84% 0.011 251)",
+          "oklch(95% 0.004 251)"
+        ]
+      },
+      "todo-dark": {
+        "role": "neutral",
+        "displayName": "To-go Grey (dark theme)",
+        "canonical": "#28303a",
+        "tonalRamp": [
+          "oklch(15% 0.008 254)",
+          "oklch(27% 0.015 254)",
+          "oklch(38% 0.019 254)",
+          "oklch(50% 0.021 254)",
+          "oklch(61% 0.021 254)",
+          "oklch(73% 0.017 254)",
+          "oklch(84% 0.011 254)",
+          "oklch(95% 0.004 254)"
+        ]
+      },
+      "todo-hover-dark": {
+        "role": "neutral",
+        "displayName": "Todo hover (dark theme)",
+        "canonical": "#36404c",
+        "tonalRamp": [
+          "oklch(15% 0.010 253)",
+          "oklch(27% 0.017 253)",
+          "oklch(38% 0.022 253)",
+          "oklch(50% 0.025 253)",
+          "oklch(61% 0.025 253)",
+          "oklch(73% 0.020 253)",
+          "oklch(84% 0.012 253)",
+          "oklch(95% 0.005 253)"
+        ]
+      },
+      "fits-dark": {
+        "role": "primary",
+        "displayName": "Pale Listings Yellow (dark theme)",
+        "canonical": "#5a4a12",
+        "tonalRamp": [
+          "oklch(15% 0.030 92)",
+          "oklch(27% 0.053 92)",
+          "oklch(38% 0.068 92)",
+          "oklch(50% 0.075 92)",
+          "oklch(61% 0.075 92)",
+          "oklch(73% 0.060 92)",
+          "oklch(84% 0.038 92)",
+          "oklch(95% 0.015 92)"
+        ]
+      },
+      "fits-edge-dark": {
+        "role": "neutral",
+        "displayName": "Fits edge (dark theme)",
+        "canonical": "#ffe48a",
+        "tonalRamp": [
+          "oklch(15% 0.046 93)",
+          "oklch(27% 0.080 93)",
+          "oklch(38% 0.102 93)",
+          "oklch(50% 0.114 93)",
+          "oklch(61% 0.114 93)",
+          "oklch(73% 0.091 93)",
+          "oklch(84% 0.057 93)",
+          "oklch(95% 0.023 93)"
+        ]
+      },
+      "danger-dark": {
+        "role": "status",
+        "displayName": "Danger (dark theme)",
+        "canonical": "#ff9c96",
+        "tonalRamp": [
+          "oklch(15% 0.048 24)",
+          "oklch(27% 0.084 24)",
+          "oklch(38% 0.107 24)",
+          "oklch(50% 0.119 24)",
+          "oklch(61% 0.119 24)",
+          "oklch(73% 0.096 24)",
+          "oklch(84% 0.060 24)",
+          "oklch(95% 0.024 24)"
+        ]
+      },
+      "good-dark": {
+        "role": "status",
+        "displayName": "Good (dark theme)",
+        "canonical": "#5fd0a0",
+        "tonalRamp": [
+          "oklch(15% 0.050 163)",
+          "oklch(27% 0.088 163)",
+          "oklch(38% 0.113 163)",
+          "oklch(50% 0.126 163)",
+          "oklch(61% 0.126 163)",
+          "oklch(73% 0.100 163)",
+          "oklch(84% 0.063 163)",
+          "oklch(95% 0.025 163)"
+        ]
+      },
+      "course-0-fill-dark": {
+        "role": "secondary",
+        "displayName": "Course 0 fill (dark theme)",
+        "canonical": "#c02c78",
+        "tonalRamp": [
+          "oklch(15% 0.074 355)",
+          "oklch(27% 0.130 355)",
+          "oklch(38% 0.167 355)",
+          "oklch(50% 0.186 355)",
+          "oklch(61% 0.186 355)",
+          "oklch(73% 0.149 355)",
+          "oklch(84% 0.093 355)",
+          "oklch(95% 0.037 355)"
+        ]
+      },
+      "course-1-fill-dark": {
+        "role": "secondary",
+        "displayName": "Course 1 fill (dark theme)",
+        "canonical": "#2f60ea",
+        "tonalRamp": [
+          "oklch(15% 0.086 265)",
+          "oklch(27% 0.151 265)",
+          "oklch(38% 0.194 265)",
+          "oklch(50% 0.216 265)",
+          "oklch(61% 0.216 265)",
+          "oklch(73% 0.173 265)",
+          "oklch(84% 0.108 265)",
+          "oklch(95% 0.043 265)"
+        ]
+      },
+      "course-0-text-dark": {
+        "role": "secondary",
+        "displayName": "Course 0 text (dark theme)",
+        "canonical": "#ff93c4",
+        "tonalRamp": [
+          "oklch(15% 0.056 352)",
+          "oklch(27% 0.099 352)",
+          "oklch(38% 0.127 352)",
+          "oklch(50% 0.141 352)",
+          "oklch(61% 0.141 352)",
+          "oklch(73% 0.113 352)",
+          "oklch(84% 0.070 352)",
+          "oklch(95% 0.028 352)"
+        ]
+      },
+      "course-1-text-dark": {
+        "role": "secondary",
+        "displayName": "Course 1 text (dark theme)",
+        "canonical": "#8facff",
+        "tonalRamp": [
+          "oklch(15% 0.050 269)",
+          "oklch(27% 0.087 269)",
+          "oklch(38% 0.112 269)",
+          "oklch(50% 0.124 269)",
+          "oklch(61% 0.124 269)",
+          "oklch(73% 0.099 269)",
+          "oklch(84% 0.062 269)",
+          "oklch(95% 0.025 269)"
+        ]
+      },
+      "course-2-text-dark": {
+        "role": "secondary",
+        "displayName": "Course 2 text (dark theme)",
+        "canonical": "#5fd0a0",
+        "tonalRamp": [
+          "oklch(15% 0.050 163)",
+          "oklch(27% 0.088 163)",
+          "oklch(38% 0.113 163)",
+          "oklch(50% 0.126 163)",
+          "oklch(61% 0.126 163)",
+          "oklch(73% 0.100 163)",
+          "oklch(84% 0.063 163)",
+          "oklch(95% 0.025 163)"
+        ]
+      },
+      "course-3-text-dark": {
+        "role": "secondary",
+        "displayName": "Course 3 text (dark theme)",
+        "canonical": "#ff9d6e",
+        "tonalRamp": [
+          "oklch(15% 0.053 46)",
+          "oklch(27% 0.093 46)",
+          "oklch(38% 0.119 46)",
+          "oklch(50% 0.133 46)",
+          "oklch(61% 0.133 46)",
+          "oklch(73% 0.106 46)",
+          "oklch(84% 0.066 46)",
+          "oklch(95% 0.027 46)"
+        ]
+      },
+      "course-4-text-dark": {
+        "role": "secondary",
+        "displayName": "Course 4 text (dark theme)",
+        "canonical": "#5cc8dc",
+        "tonalRamp": [
+          "oklch(15% 0.041 212)",
+          "oklch(27% 0.072 212)",
+          "oklch(38% 0.092 212)",
+          "oklch(50% 0.102 212)",
+          "oklch(61% 0.102 212)",
+          "oklch(73% 0.082 212)",
+          "oklch(84% 0.051 212)",
+          "oklch(95% 0.020 212)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Main heading of the public home page."
+      },
+      "lecture-number": {
+        "displayName": "Lecture number",
+        "purpose": "The next or current lecture, beside its title."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Page headings."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Main sections, grid title and quiz questions."
+      },
+      "title-small": {
+        "displayName": "Title small",
+        "purpose": "Side lists and the time choice."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Everything else."
+      },
+      "block": {
+        "displayName": "Block",
+        "purpose": "Lecture titles inside the grid."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Hour names and minute marks only."
+      },
+      "wordmark": {
+        "displayName": "Wordmark",
+        "purpose": "The product name in the top bar."
+      }
+    },
+    "shadows": [],
+    "motion": [
+      {
+        "name": "ease",
+        "value": "cubic-bezier(0.2, 0.8, 0.2, 1)",
+        "purpose": "Default easing."
+      },
+      {
+        "name": "button-colour",
+        "value": "150ms",
+        "purpose": "Button hover colours."
+      },
+      {
+        "name": "light",
+        "value": "180ms, delayed 35ms per lecture",
+        "purpose": "Lectures that fit light up in order after a time is chosen. Off with reduced motion."
+      },
+      {
+        "name": "listening",
+        "value": "1.4s ease-in-out infinite",
+        "purpose": "Status ring while recording. Off with reduced motion."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "phone",
+        "value": "max-width: 719px"
+      },
+      {
+        "name": "public-home-narrow",
+        "value": "max-width: 1023px"
+      },
+      {
+        "name": "lecture-stacked",
+        "value": "max-width: 1099px"
+      },
+      {
+        "name": "home-two-column",
+        "value": "max-width: 1159px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "The main action, in the course colour. Shown here for course colour 1.",
+      "html": "<button class=\"ds-primary\">Play lecture 32</button>",
+      "css": ".ds-primary{background:var(--course,#1f4fd8);color:#fff} .ds-primary{font-family:var(--font-archivo),Archivo,sans-serif;display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 1.25rem;border:1.5px solid transparent;border-radius:var(--radius,4px);font-size:.9375rem;font-weight:700;cursor:pointer;transition:background-color 150ms var(--ease,ease),color 150ms var(--ease,ease)} .ds-primary:hover{background:var(--ink,#14181f);color:var(--ground,#f3f5f4)} .ds-primary:focus-visible{outline:3px solid var(--ink,#14181f);outline-offset:2px;}"
+    },
+    {
+      "name": "Secondary Button",
+      "kind": "button",
+      "refersTo": "button",
+      "description": "Every other action.",
+      "html": "<button class=\"ds-secondary\">Open course</button>",
+      "css": ".ds-secondary{background:transparent;color:var(--ink,#14181f)} .ds-secondary{font-family:var(--font-archivo),Archivo,sans-serif;display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 1.25rem;border:1.5px solid var(--ink,#14181f);border-radius:var(--radius,4px);font-size:.9375rem;font-weight:700;cursor:pointer;transition:background-color 150ms var(--ease,ease),color 150ms var(--ease,ease)} .ds-secondary:hover{background:var(--ink,#14181f);color:var(--ground,#f3f5f4)} .ds-secondary:focus-visible{outline:3px solid var(--ink,#14181f);outline-offset:2px;}"
+    },
+    {
+      "name": "Field",
+      "kind": "input",
+      "refersTo": "field",
+      "description": "Text input with its label above.",
+      "html": "<label class=\"ds-label\">YouTube playlist link<input class=\"ds-field\" placeholder=\"https://www.youtube.com/playlist?list=…\"></label>",
+      "css": ".ds-label{font-family:var(--font-archivo),Archivo,sans-serif;display:grid;gap:.375rem;font-size:.9375rem;font-weight:600;color:var(--ink,#14181f)} .ds-field{font:inherit;font-weight:400;min-height:44px;padding:.5rem .75rem;border:1.5px solid var(--ink,#14181f);border-radius:var(--radius,4px);background:var(--raised,#fff);color:inherit} .ds-field::placeholder{color:var(--muted,#4b535f);opacity:1} .ds-field:focus-visible{outline:3px solid var(--ink,#14181f);outline-offset:2px;}"
+    },
+    {
+      "name": "Header Bar",
+      "kind": "nav",
+      "refersTo": "header-bar",
+      "description": "Main navigation. The current page has an ink bar under its link.",
+      "html": "<nav class=\"ds-bar\"><b class=\"ds-mark\">Study-Notion</b><a href=\"#\" aria-current=\"page\">Home</a><a href=\"#\">Library</a><a href=\"#\">Review</a></nav>",
+      "css": ".ds-bar{font-family:var(--font-archivo),Archivo,sans-serif;display:flex;align-items:center;gap:1.5rem;min-height:64px;padding:0 2rem;background:var(--yellow,#ffc51f);color:var(--on-yellow,#14181f);font-size:.9375rem;font-weight:600} .ds-mark{font-size:1.5rem;font-weight:800;font-stretch:80%} .ds-bar a{display:grid;align-items:center;min-height:44px;color:inherit;text-decoration:none} .ds-bar a:hover,.ds-bar a[aria-current]{box-shadow:inset 0 -5px 0 -2px var(--on-yellow,#14181f)} .ds-bar a:focus-visible{outline:3px solid var(--on-yellow,#14181f);outline-offset:2px}"
+    },
+    {
+      "name": "Time Choice",
+      "kind": "custom",
+      "refersTo": "segment-selected",
+      "description": "A radio group drawn as one control. The selected time is yellow.",
+      "html": "<fieldset class=\"ds-times\"><legend>How long have you got?</legend><label><input type=\"radio\" name=\"ds-time\"><span>15 min</span></label><label><input type=\"radio\" name=\"ds-time\"><span>30 min</span></label><label><input type=\"radio\" name=\"ds-time\" checked><span>45 min</span></label><label><input type=\"radio\" name=\"ds-time\"><span>1 hour</span></label></fieldset>",
+      "css": ".ds-times{font-family:var(--font-archivo),Archivo,sans-serif;display:grid;grid-template-columns:repeat(4,1fr);max-width:400px;margin:0;padding:0;border:0;color:var(--ink,#14181f);font-size:.9375rem} .ds-times legend{margin-bottom:.625rem;padding:0;font-size:1rem;font-weight:700} .ds-times label{position:relative} .ds-times input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer} .ds-times span{display:grid;place-items:center;min-height:44px;border:1.5px solid var(--ink,#14181f);border-left-width:0;font-weight:600} .ds-times label:first-of-type span{border-left-width:1.5px;border-radius:4px 0 0 4px} .ds-times label:last-of-type span{border-radius:0 4px 4px 0} .ds-times label:hover span{background:var(--todo,#dde3e8)} .ds-times input:checked+span{background:var(--yellow,#ffc51f);color:var(--on-yellow,#14181f);font-weight:800} .ds-times input:focus-visible+span{outline:3px solid var(--ink,#14181f);outline-offset:2px;position:relative;z-index:1}"
+    },
+    {
+      "name": "Hour Grid Row",
+      "kind": "custom",
+      "refersTo": "block-next",
+      "description": "One hour. Width is lecture length; states differ by fill, outline and weight.",
+      "html": "<div class=\"ds-row\"><span class=\"ds-hour\">Hour 5</span><div class=\"ds-lane\"><a href=\"#\" class=\"ds-watched\" style=\"width:18%\"><b>31</b> Encryption program</a><a href=\"#\" class=\"ds-next\" style=\"width:30%\"><b>32</b> Functions in Python are easy</a><a href=\"#\" class=\"ds-fits\" style=\"width:28%\"><b>33</b> Python default arguments</a><a href=\"#\" class=\"ds-todo\" style=\"width:24%\"><b>37</b> Membership operators</a></div></div>",
+      "css": ".ds-row{font-family:var(--font-archivo),Archivo,sans-serif;display:flex;height:36px;color:var(--ink,#14181f)} .ds-hour{flex:0 0 64px;color:var(--muted,#4b535f);font-size:.75rem;line-height:34px} .ds-lane{display:flex;flex:1;min-width:0} .ds-lane a{box-sizing:border-box;height:34px;padding:0 7px;border-right:2px solid var(--ground,#f3f5f4);background-clip:padding-box;overflow:hidden;color:inherit;font-size:.8125rem;font-stretch:80%;line-height:34px;text-decoration:none;text-overflow:ellipsis;white-space:nowrap} .ds-lane a:hover{text-decoration:underline} .ds-lane a:focus-visible{outline:3px solid var(--ink,#14181f);outline-offset:2px;position:relative;z-index:1} .ds-lane .ds-watched{background-color:var(--course,#1f4fd8);color:#fff} .ds-lane .ds-next{background-color:var(--yellow,#ffc51f);color:var(--on-yellow,#14181f);box-shadow:inset 0 0 0 3px var(--ink,#14181f);font-weight:800} .ds-lane .ds-fits{background-color:var(--fits,#ffe48a);box-shadow:inset 0 0 0 1.5px var(--fits-edge,#14181f)} .ds-lane .ds-todo{background-color:var(--todo,#dde3e8)} .ds-lane .ds-todo:hover{background-color:var(--todo-hover,#ccd5dc);text-decoration:none}"
+    },
+    {
+      "name": "Limit Notice",
+      "kind": "custom",
+      "refersTo": "notice",
+      "description": "A daily limit, shown neutrally. Red is only for real failures.",
+      "html": "<div class=\"ds-notice\">You’ve used today’s tutor questions. You get more tomorrow. You can keep watching, and saved quizzes still work.</div>",
+      "css": ".ds-notice{font-family:var(--font-archivo),Archivo,sans-serif;max-width:420px;padding:.75rem 1rem;border:1.5px solid var(--ink,#14181f);border-radius:var(--radius,4px);background:var(--raised,#fff);color:var(--ink,#14181f);font-size:.9375rem;line-height:1.45}"
+    },
+    {
+      "name": "Minute Link",
+      "kind": "custom",
+      "refersTo": "time-link",
+      "description": "Jumps to a minute in a lecture.",
+      "html": "<a class=\"ds-time\" href=\"#\">Rewatch 0:45</a>",
+      "css": ".ds-time{font-family:var(--font-archivo),Archivo,sans-serif;padding:.1em .35em;border-radius:3px;background:var(--fits,#ffe48a);color:var(--ink,#14181f);font-size:.9375rem;font-weight:700;font-variant-numeric:tabular-nums;text-decoration:none} .ds-time:hover{background:var(--yellow,#ffc51f);color:var(--on-yellow,#14181f)} .ds-time:focus-visible{outline:3px solid var(--ink,#14181f);outline-offset:2px;}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Listings Page",
+    "overview": "A course is drawn like a page of TV listings. Each row is one hour, each lecture is a block as wide as it is long, and the whole course is on one page. The learner sees what comes next, what fits in the time they have, and how far is left.\n\nThe look is flat and compact: a yellow bar, a pale cool ground, ink text, condensed Archivo, thin ink outlines and one strong colour for the course. Rules, columns and space organise the page. The type does the work that pictures and icons do elsewhere.\n\nThe system covers the Next.js app in `web/`. Tokens live in `web/app/globals.css`. Light is the default; dark is set by `data-theme=\"dark\"` on the root element and has the same structure.",
+    "keyCharacteristics": [
+      "Time is the grid: width always means length.",
+      "Yellow points to where you are, what you picked and what comes next.",
+      "One flat colour per course, the same on every page.",
+      "States differ by fill, outline and weight as well as colour.",
+      "Flat surfaces, thin outlines, 4px corners, no elevation."
+    ],
+    "rules": [
+      {
+        "name": "The Yellow Points Rule",
+        "body": "Full yellow is only for navigation, \"next\", and the option the learner has selected. It is never a general accent, a course colour or an action button. Small exceptions already in the build: selected text, search matches, hover on a minute link, and the wordmark on a certificate.",
+        "section": "colors"
+      },
+      {
+        "name": "The One Course, One Colour Rule",
+        "body": "A page about a course uses that course's colour and no other. Lists of courses may show several, one per course. Course colour never signals success, failure or importance.",
+        "section": "colors"
+      },
+      {
+        "name": "The Two Themes Rule",
+        "body": "Every colour comes from a token with a value for both themes. Normal text keeps at least 4.5:1. White on the course fills measures 5.3:1 to 6.6:1, muted text on the ground 7.1:1 light and 8.5:1 dark, and ink on yellow 11.2:1.",
+        "section": "colors"
+      },
+      {
+        "name": "The Number Leads Rule",
+        "body": "The lecture number is the largest thing on a study page. It sits beside the title, never above it.",
+        "section": "typography"
+      },
+      {
+        "name": "The Plain Heading Rule",
+        "body": "A heading starts its own section. No small label, category or counter goes above it, and supporting text goes below. Text is in sentence case, never spaced capitals.",
+        "section": "typography"
+      },
+      {
+        "name": "The Steady Figures Rule",
+        "body": "Times, counts and lengths use tabular figures.",
+        "section": "typography"
+      },
+      {
+        "name": "The Fit-the-Course Rule",
+        "body": "Layouts must hold from one lecture to about 300. Long titles are cut off inside blocks on desktop and wrap on phones.",
+        "section": "layout"
+      },
+      {
+        "name": "The Flat Page Rule",
+        "body": "Nothing floats. The \"needs work\" stripe is the only patterned fill, because it has to read without colour.",
+        "section": "elevation"
+      },
+      {
+        "name": "The One Moment Rule",
+        "body": "Choosing a time lights the lectures that fit, one after another: 180ms each, 35ms apart. It plays only after the learner chooses, never on page load. This is the only authored motion. The pulse while recording and short button colour changes are feedback. Reduced motion removes them all, and the result is still shown and announced.",
+        "section": "components"
+      },
+      {
+        "name": "The Limits Are Not Errors Rule",
+        "body": "Reaching a daily limit is shown as a neutral notice. It says when more arrives, how to continue, and what still works. The learner's unsent question is kept.",
+        "section": "components"
+      }
+    ],
+    "dos": [
+      "Do draw lecture length to scale wherever a course is shown.",
+      "Do give every state a second sign besides colour: fill pattern, outline, weight, mark or words.",
+      "Do make controls at least 44px tall, and 48px for lecture rows on phones. A minute link standing alone looks smaller but has a 44px touch area.",
+      "Do keep focus at 3:1 or more against whatever it sits on, in both themes. On yellow it is the fixed dark ink, on a course fill it is white, and on the next lecture it sits inside that block's own outline.",
+      "Do check new colours in both themes before adding a token.",
+      "Do show real numbers from the learner's course, including how much is left.",
+      "Do use plain words after a gap, such as \"Last sitting, 4 days ago\"."
+    ],
+    "donts": [
+      "Don't use yellow for decoration or for action buttons.",
+      "Don't give a course a second colour or use a course colour for a state.",
+      "Don't put small labels above headings.",
+      "Don't add shadows, gradients, glass or a second pattern.",
+      "Don't use cards to lay out a page. Use rows, rules and columns.",
+      "Don't invent numbers, testimonials or activity, and don't add streaks or guilt messages.",
+      "Don't show a daily limit in red.",
+      "Don't add entrance effects or a second authored animation.",
+      "Don't cover the video with AI prompts."
+    ]
+  }
+}
